@@ -1,0 +1,40 @@
+Metadata-Version: 2.4
+Name: signal_ICT_Isha_12
+Version: 0.1
+Summary: Python package for signal generation and operations in ICT
+Author: Isha Dave
+Author-email: isha.dave138383@marwadiuniversity.ac.in
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.6
+Description-Content-Type: text/markdown
+Requires-Dist: numpy
+Requires-Dist: matplotlib
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
+
+# Signal LHC - Isha
+
+This project demonstrates basic signal generation and signal operations using Python (NumPy and Matplotlib).
+
+---
+
+## Project Files
+- `unitary_signals.py` → Generates unit step, unit impulse, and ramp signals.
+- `waveforms.py` → Generates sine, cosine, and exponential signals.
+- `operations.py` → Implements time shifting, time scaling, addition, and multiplication of signals.
+- `main.py` → Runs all tasks and displays the results with plots.
+
+---
+
+## Requirements
+Install Python libraries before running:
+```bash
+pip install numpy matplotlib
